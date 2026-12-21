@@ -1,6 +1,6 @@
 cask "fortibar" do
-  version "1.8.2"
-  sha256 "4eedc26fb19c2cd7a093a26b09a89d1d5ca7bfb3ab886897d8e6a889cfcf1f96"
+  version "1.9.0"
+  sha256 "6405005fa1de0cbcc5c38e19c718de454d3fa739a47da57a618dab188524254f"
 
   url "https://github.com/RomanVassilchenko/FortiBar/releases/download/v#{version}/FortiBar_v#{version}.dmg"
   name "FortiBar"
