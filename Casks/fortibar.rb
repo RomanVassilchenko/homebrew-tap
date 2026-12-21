@@ -18,10 +18,13 @@ cask "fortibar" do
   app "FortiBar.app"
   binary "#{appdir}/FortiBar.app/Contents/MacOS/FortiBar", target: "fortibar"
 
-  # Upgrades run the old version's uninstall: keep the sudo rule here, only --zap removes it
+  # Upgrades run the old version's uninstall: keep the sudo rule and helper here, only --zap removes them
   uninstall quit: "com.romanvassilchenko.FortiBar"
 
-  zap delete: "/etc/sudoers.d/fortibar",
+  zap delete: [
+        "/etc/sudoers.d/fortibar",
+        "/Library/PrivilegedHelperTools/com.romanvassilchenko.FortiBar",
+      ],
       trash:  [
         "~/Library/Application Support/FortiBar",
         "~/Library/Logs/FortiBar",
